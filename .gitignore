@@ -1,2 +1,21 @@
+# Environment variables
 .env
+.env.local
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Virtual environments
+venv/
+.venv/
+
+# Build artifacts
+dist/
+build/
+
+# macOS
+.DS_Store
 
